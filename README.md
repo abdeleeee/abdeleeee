@@ -5,6 +5,9 @@
 <br/>
 
 <div align="center">
+  <a href="https://abdeleeee.github.io">
+    <img src="https://img.shields.io/badge/Portfolio-abdeleeee.github.io-38BDF8?style=for-the-badge&logo=vercel&logoColor=070C18" alt="Portfolio Live" />
+  </a>
   <a href="https://www.linkedin.com/in/abdelmoghit-el-azzouzi/">
     <img src="https://img.shields.io/badge/LinkedIn-Abdelmoghit_El_Azzouzi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
