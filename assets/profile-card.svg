@@ -8,7 +8,7 @@
   <style>
     .mono {
       font-family: 'Cascadia Code', 'Fira Code', Consolas, Monaco, monospace;
-      font-size: 15px;
+      font-size: 14.5px;
     }
     .bar-title {
       font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -40,20 +40,8 @@
     <tspan fill="#38BDF8">"objectif"</tspan><tspan fill="#94A3B8">: </tspan>
     <tspan fill="#FDE68A">"Recherche d'un PFA en alternance (3 mois) — Full-Stack, Cloud/DevOps ou Data Analytics"</tspan><tspan fill="#64748B">,</tspan>
   </text>
-  <text x="58" y="150" class="mono">
-    <tspan fill="#38BDF8">"immersions"</tspan><tspan fill="#94A3B8">: [</tspan>
-    <tspan fill="#C4B5FD">"STMicroelectronics (Data Analyst &amp; PSE)"</tspan><tspan fill="#94A3B8">, </tspan>
-    <tspan fill="#C4B5FD">"Aginode (Système de Management)"</tspan><tspan fill="#94A3B8">, </tspan>
-    <tspan fill="#C4B5FD">"Bosch"</tspan><tspan fill="#94A3B8">]</tspan><tspan fill="#64748B">,</tspan>
-  </text>
-  <text x="58" y="176" class="mono">
-    <tspan fill="#38BDF8">"focus_actuel"</tspan><tspan fill="#94A3B8">: [</tspan>
-    <tspan fill="#A7F3D0">"Microservices Spring Boot 4"</tspan><tspan fill="#94A3B8">, </tspan>
-    <tspan fill="#A7F3D0">"Spring AI &amp; MCP"</tspan><tspan fill="#94A3B8">, </tspan>
-    <tspan fill="#A7F3D0">"Angular 19"</tspan><tspan fill="#94A3B8">, </tspan>
-    <tspan fill="#A7F3D0">"Power BI &amp; KPI"</tspan><tspan fill="#94A3B8">, </tspan>
-    <tspan fill="#A7F3D0">"OPNsense / Wazuh SIEM"</tspan><tspan fill="#94A3B8">]</tspan><tspan fill="#64748B">,</tspan>
-  </text>
+  <text x="58" y="150" class="mono"><tspan fill="#38BDF8">"immersions"</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#C4B5FD">"STMicroelectronics (Data Analyst &amp; PSE)"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#C4B5FD">"Aginode (Système de Management)"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#C4B5FD">"Bosch"</tspan><tspan fill="#94A3B8">]</tspan><tspan fill="#64748B">,</tspan></text>
+  <text x="58" y="176" class="mono"><tspan fill="#38BDF8">"focus_actuel"</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#A7F3D0">"Microservices Spring Boot 4"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A7F3D0">"Spring AI &amp; MCP"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A7F3D0">"Angular 19"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A7F3D0">"Power BI &amp; KPI"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#A7F3D0">"OPNsense / Wazuh SIEM"</tspan><tspan fill="#94A3B8">]</tspan><tspan fill="#64748B">,</tspan></text>
   <text x="58" y="202" class="mono">
     <tspan fill="#38BDF8">"langues"</tspan><tspan fill="#94A3B8">: { </tspan>
     <tspan fill="#7DD3FC">"arabe"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#E2E8F0">"Maternelle"</tspan><tspan fill="#94A3B8">, </tspan>
