@@ -34,6 +34,7 @@
   <img src="https://img.shields.io/badge/Angular_19-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/Flutter_%26_Dart-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
 </p>
 
@@ -66,6 +67,7 @@
 | :--- | :--- | :--- |
 | **[ebank-ms-app](https://github.com/abdeleeee/ebank-ms-app)** | Architecture microservices bancaire complète : Eureka Discovery, Spring Cloud Gateway (CORS), OpenFeign, **Agent IA bancaire (Spring AI 2 + double serveur/client MCP Streamable HTTP + Bot Telegram)** et interface **Angular 19 Standalone**. | `Spring Boot 4` `Spring AI` `MCP` `Angular 19` |
 | **[securetech-siem-opnsense](https://github.com/abdeleeee/securetech-siem-opnsense)** | Architecture réseau sécurisée multi-zones : pare-feu **OPNsense**, détection d'intrusion **Suricata IDS**, supervision centralisée **Wazuh SIEM** (`syslog 514/udp` + agents) et validation par tests brute-force SSH en temps réel. | `OPNsense` `Suricata` `Wazuh SIEM` `Debian 12` |
+| **[ai-lab-django](https://github.com/abdeleeee/ai-lab-django)** | Plateforme web **Django** réalisée en binôme (avec Oussama Boustane) : laboratoires interactifs de probabilités, statistiques descriptives & inférentielles (tests z, t, χ², IC), algèbre linéaire, espace étudiant & administration. | `Python` `Django` `Data / IA` `SQLite` |
 | **[angular-spring-products](https://github.com/abdeleeee/angular-spring-products)** | Application Full-Stack de gestion de produits avec API REST Spring Boot, tests MockMvc et interface SPA Angular réactive. | `Spring Boot` `Angular` `REST API` `JUnit 5` |
 | **[bdcc-mundia-spring-mvc](https://github.com/abdeleeee/bdcc-mundia-spring-mvc)** | Application web Spring MVC sécurisée avec gestion CRUD, recherche dynamique, Spring Security basé sur les rôles et vues Thymeleaf. | `Spring MVC` `Spring Security` `Thymeleaf` `JPA` |
 | **[Projet-Reseau-VLAN-Routage](https://github.com/abdeleeee/Projet-Reseau-VLAN-Routage)** | Conception et simulation d'une infrastructure réseau segmentée par VLANs avec routage inter-VLAN et routage statique. | `Cisco` `VLAN` `Routage Statique` |
