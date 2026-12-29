@@ -87,6 +87,21 @@
 
 ---
 
+### Certifications Vérifiées
+
+| Certification | Organisme | Date | Vérification |
+| :--- | :--- | :--- | :--- |
+| **CCNA: Introduction to Networks** | Cisco Networking Academy | Mai 2026 | [Badge Credly ↗](https://www.credly.com/badges/e7c8331e-a731-4723-a7d5-83c9aa74c3b2/public_url) |
+| **Networking Basics** | Cisco Networking Academy | Janv. 2026 | [Badge Credly ↗](https://www.credly.com/badges/e315bd10-bf21-44f4-90af-84e4163da39d/public_url) |
+
+<p align="center">
+  <a href="https://www.credly.com/users/el-azzouzi-abdelmoughite/badges/credly">
+    <img src="https://img.shields.io/badge/Credly-Badges_Cisco_Vérifiés-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Badges Cisco sur Credly" />
+  </a>
+</p>
+
+---
+
 <div align="center">
   <img src="./assets/footer.svg" alt="Abdelmoghit El Azzouzi — Casablanca, Maroc" width="100%" />
 </div>
