@@ -9,7 +9,7 @@
     <img src="https://img.shields.io/badge/LinkedIn-Abdelmoghit_El_Azzouzi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:abdelmoghitelazzouzi@gmail.com">
-    <img src="https://img.shields.io/badge/Email-abdelmoghitelazzouzi%40gmail.com-0F172A?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email" />
+    <img src="./assets/email-badge.svg" alt="abdelmoghitelazzouzi@gmail.com" height="28" />
   </a>
   <img src="https://img.shields.io/github/followers/abdeleeee?label=Followers&style=for-the-badge&color=6366F1&logo=github" alt="GitHub Followers" />
   <img src="https://img.shields.io/badge/PFA_Alternance-Disponible_(3_mois)-22C55E?style=for-the-badge&logo=rocket&logoColor=white" alt="Open to PFA" />
